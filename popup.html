@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><title>抖音图片旋转助手</title>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{width:240px;padding:16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+.h{display:flex;align-items:center;gap:10px;margin-bottom:14px}.logo{width:32px;height:32px;background:linear-gradient(135deg,#fe2c55,#ff6a88);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px;font-weight:bold}
+.t{font-size:15px;font-weight:600;color:#161823}
+.row{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;background:#f7f8fa;border-radius:8px;margin-bottom:12px}
+.lbl{font-size:13px;color:#666}.sw{position:relative;width:40px;height:22px;background:#ccc;border-radius:11px;transition:.2s;cursor:pointer}.sw.on{background:#25b853}.sw::after{content:'';position:absolute;top:2px;left:2px;width:18px;height:18px;background:#fff;border-radius:50%;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.15)}.sw.on::after{transform:translateX(18px)}
+.info{margin-top:4px;font-size:11px;color:#888;line-height:1.6}</style></head>
+<body>
+<div class="h"><div class="logo">↺</div><div class="t">图片旋转助手</div></div>
+<div class="row" id="row"><span class="lbl">自动旋转</span><div class="sw" id="sw"></div></div>
+<div class="info">打开抖音图片查看页后，点击右上角按钮开启旋转。所有竖向（9:16）图片将自动旋转为横屏显示，翻页切换正常，操作栏不受影响。</div>
+<script src="popup.js"></script></body></html>
