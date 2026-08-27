@@ -19,6 +19,28 @@
 
 ---
 
+## 🖼 效果展示
+
+### 未旋转（默认）
+
+竖向（9:16）大图以原始方向显示，画面被压缩在弹窗中央，两侧留白严重，观看体验不佳。
+
+![未旋转](screenshots/before-rotate.png)
+
+### 旋转后 — 带评论模式
+
+点击「开启旋转」后，图片自动旋转为横屏显示，完整充满播放区。右侧评论栏正常展示，操作栏不受影响，右上角按钮变为绿色「✓ 已开启旋转」。
+
+![旋转带评论](screenshots/rotated-with-comments.png)
+
+### 旋转后 — 全屏沉浸模式
+
+旋转在全屏模式下同样生效，图片横向铺满整个屏幕，视觉体验大幅提升。
+
+![旋转全屏](screenshots/rotated-fullscreen.png)
+
+---
+
 ## 📦 安装方法
 
 本插件以「解压版（Unpacked）」方式加载，无需上架应用商店。
@@ -97,7 +119,8 @@ douyin-chrome-extension/
 ├── content.js         # 核心逻辑：旋转、拖拽、状态管理
 ├── popup.html         # 工具栏弹窗（开关状态展示）
 ├── popup.js           # 弹窗与 content script 的通信
-└── icons/             # 扩展图标（16 / 48 / 128 px）
+├── icons/             # 扩展图标（16 / 48 / 128 px）
+└── screenshots/       # 效果展示截图
 ```
 
 - **Manifest V3**：使用 `activeTab` + `host_permissions` 限定在 `*.douyin.com/*`。
